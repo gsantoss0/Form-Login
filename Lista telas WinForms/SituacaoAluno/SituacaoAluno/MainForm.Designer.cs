@@ -26,6 +26,8 @@ namespace SituacaoAluno
 		private System.Windows.Forms.Label label6;
 		private System.Windows.Forms.Label lblMedia;
 		private System.Windows.Forms.Label lblSituacao;
+		private System.Windows.Forms.Label label7;
+		private System.Windows.Forms.TextBox txtNome;
 		
 		/// <summary>
 		/// Disposes resources used by the form.
@@ -60,6 +62,8 @@ namespace SituacaoAluno
 			this.label6 = new System.Windows.Forms.Label();
 			this.lblMedia = new System.Windows.Forms.Label();
 			this.lblSituacao = new System.Windows.Forms.Label();
+			this.label7 = new System.Windows.Forms.Label();
+			this.txtNome = new System.Windows.Forms.TextBox();
 			this.SuspendLayout();
 			// 
 			// label1
@@ -158,11 +162,29 @@ namespace SituacaoAluno
 			this.lblSituacao.Size = new System.Drawing.Size(0, 18);
 			this.lblSituacao.TabIndex = 11;
 			// 
+			// label7
+			// 
+			this.label7.AutoSize = true;
+			this.label7.Location = new System.Drawing.Point(33, 59);
+			this.label7.Name = "label7";
+			this.label7.Size = new System.Drawing.Size(54, 18);
+			this.label7.TabIndex = 12;
+			this.label7.Text = "Nome:";
+			// 
+			// txtNome
+			// 
+			this.txtNome.Location = new System.Drawing.Point(88, 53);
+			this.txtNome.Name = "txtNome";
+			this.txtNome.Size = new System.Drawing.Size(307, 26);
+			this.txtNome.TabIndex = 13;
+			// 
 			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 18F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(484, 361);
+			this.Controls.Add(this.txtNome);
+			this.Controls.Add(this.label7);
 			this.Controls.Add(this.lblSituacao);
 			this.Controls.Add(this.lblMedia);
 			this.Controls.Add(this.label6);
