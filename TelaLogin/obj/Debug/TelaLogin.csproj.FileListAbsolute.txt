@@ -1,0 +1,8 @@
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\bin\Debug\TelaLogin.exe.config
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\bin\Debug\TelaLogin.exe
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\bin\Debug\TelaLogin.pdb
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.csprojResolveAssemblyReference.cache
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.TelaLogin.resources
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.csproj.GenerateResource.Cache
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.exe
+C:\Users\giord\OneDrive\Documentos\SharpDevelop Projects\TelaLogin\TelaLogin\obj\Debug\TelaLogin.pdb
