@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\bin\Debug\SituacaoAlunoRecuperacao.exe.config
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\bin\Debug\SituacaoAlunoRecuperacao.exe
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\bin\Debug\SituacaoAlunoRecuperacao.pdb
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\obj\Debug\SituacaoAlunoRecuperacao.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\obj\Debug\SituacaoAlunoRecuperacao.MainForm.resources
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\obj\Debug\SituacaoAlunoRecuperacao.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\obj\Debug\SituacaoAlunoRecuperacao.exe
+C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\SituacaoAlunoRecuperacao\SituacaoAlunoRecuperacao\obj\Debug\SituacaoAlunoRecuperacao.pdb

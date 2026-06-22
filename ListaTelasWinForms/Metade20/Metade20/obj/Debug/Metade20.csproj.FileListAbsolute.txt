@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\bin\Debug\Metade20.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\bin\Debug\Metade20.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\bin\Debug\Metade20.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\obj\Debug\Metade20.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\obj\Debug\Metade20.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\obj\Debug\Metade20.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\obj\Debug\Metade20.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\Metade20\Metade20\obj\Debug\Metade20.pdb

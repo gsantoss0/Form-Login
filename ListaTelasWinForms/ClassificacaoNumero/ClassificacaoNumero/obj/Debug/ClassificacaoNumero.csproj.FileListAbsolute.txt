@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\bin\Debug\ClassificacaoNumero.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\bin\Debug\ClassificacaoNumero.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\bin\Debug\ClassificacaoNumero.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\obj\Debug\ClassificacaoNumero.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\obj\Debug\ClassificacaoNumero.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\obj\Debug\ClassificacaoNumero.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\obj\Debug\ClassificacaoNumero.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClassificacaoNumero\ClassificacaoNumero\obj\Debug\ClassificacaoNumero.pdb

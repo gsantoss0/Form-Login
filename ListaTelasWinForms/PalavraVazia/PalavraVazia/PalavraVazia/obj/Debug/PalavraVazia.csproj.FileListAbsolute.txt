@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\bin\Debug\PalavraVazia.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\bin\Debug\PalavraVazia.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\bin\Debug\PalavraVazia.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\obj\Debug\PalavraVazia.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\obj\Debug\PalavraVazia.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\obj\Debug\PalavraVazia.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\obj\Debug\PalavraVazia.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PalavraVazia\PalavraVazia\obj\Debug\PalavraVazia.pdb

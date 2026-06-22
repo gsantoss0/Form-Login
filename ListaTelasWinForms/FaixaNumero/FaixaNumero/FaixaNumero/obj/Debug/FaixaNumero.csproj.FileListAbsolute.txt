@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\bin\Debug\FaixaNumero.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\bin\Debug\FaixaNumero.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\bin\Debug\FaixaNumero.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\obj\Debug\FaixaNumero.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\obj\Debug\FaixaNumero.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\obj\Debug\FaixaNumero.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\obj\Debug\FaixaNumero.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\FaixaNumero\FaixaNumero\obj\Debug\FaixaNumero.pdb

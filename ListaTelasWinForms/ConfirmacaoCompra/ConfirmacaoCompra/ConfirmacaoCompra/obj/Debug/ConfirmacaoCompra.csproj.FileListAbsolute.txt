@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\obj\Debug\ConfirmacaoCompra.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\obj\Debug\ConfirmacaoCompra.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\obj\Debug\ConfirmacaoCompra.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\bin\Debug\ConfirmacaoCompra.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\bin\Debug\ConfirmacaoCompra.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\bin\Debug\ConfirmacaoCompra.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\obj\Debug\ConfirmacaoCompra.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCompra\ConfirmacaoCompra\obj\Debug\ConfirmacaoCompra.pdb

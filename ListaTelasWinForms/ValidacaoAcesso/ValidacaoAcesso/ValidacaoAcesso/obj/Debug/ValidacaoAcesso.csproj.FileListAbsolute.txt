@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\obj\Debug\ValidacaoAcesso.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\obj\Debug\ValidacaoAcesso.MainForm.resources
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\obj\Debug\ValidacaoAcesso.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\bin\Debug\ValidacaoAcesso.exe.config
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\bin\Debug\ValidacaoAcesso.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\bin\Debug\ValidacaoAcesso.pdb
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\obj\Debug\ValidacaoAcesso.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\ValidacaoAcesso\ValidacaoAcesso\obj\Debug\ValidacaoAcesso.pdb

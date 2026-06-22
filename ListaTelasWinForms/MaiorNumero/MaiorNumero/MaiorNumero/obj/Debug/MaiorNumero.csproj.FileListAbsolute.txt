@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\obj\Debug\MaiorNumero.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\obj\Debug\MaiorNumero.MainForm.resources
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\obj\Debug\MaiorNumero.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\bin\Debug\MaiorNumero.exe.config
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\bin\Debug\MaiorNumero.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\bin\Debug\MaiorNumero.pdb
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\obj\Debug\MaiorNumero.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\MaiorNumero\MaiorNumero\obj\Debug\MaiorNumero.pdb

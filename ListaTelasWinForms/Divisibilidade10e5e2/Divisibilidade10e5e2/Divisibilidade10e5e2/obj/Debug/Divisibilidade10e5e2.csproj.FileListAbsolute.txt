@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\obj\Debug\Divisibilidade10e5e2.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\obj\Debug\Divisibilidade10e5e2.MainForm.resources
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\obj\Debug\Divisibilidade10e5e2.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\bin\Debug\Divisibilidade10e5e2.exe.config
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\bin\Debug\Divisibilidade10e5e2.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\bin\Debug\Divisibilidade10e5e2.pdb
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\obj\Debug\Divisibilidade10e5e2.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\Divisibilidade10e5e2\Divisibilidade10e5e2\obj\Debug\Divisibilidade10e5e2.pdb

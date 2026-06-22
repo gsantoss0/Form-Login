@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\bin\Debug\ClubeBeneficios.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\bin\Debug\ClubeBeneficios.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\bin\Debug\ClubeBeneficios.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\obj\Debug\ClubeBeneficios.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\obj\Debug\ClubeBeneficios.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\obj\Debug\ClubeBeneficios.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\obj\Debug\ClubeBeneficios.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ClubeBeneficios\ClubeBeneficios\obj\Debug\ClubeBeneficios.pdb

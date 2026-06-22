@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\bin\Debug\NovaTemporada.exe.config
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\bin\Debug\NovaTemporada.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\bin\Debug\NovaTemporada.pdb
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\obj\Debug\NovaTemporada.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\obj\Debug\NovaTemporada.MainForm.resources
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\obj\Debug\NovaTemporada.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\obj\Debug\NovaTemporada.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\NovaTemporada\NovaTemporada\obj\Debug\NovaTemporada.pdb

@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 5.2
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConfirmacaoCancelamento", "ConfirmacaoCancelamento\ConfirmacaoCancelamento.csproj", "{97552120-A539-4066-AD6C-EE0E7C7E152A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97552120-A539-4066-AD6C-EE0E7C7E152A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97552120-A539-4066-AD6C-EE0E7C7E152A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97552120-A539-4066-AD6C-EE0E7C7E152A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97552120-A539-4066-AD6C-EE0E7C7E152A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

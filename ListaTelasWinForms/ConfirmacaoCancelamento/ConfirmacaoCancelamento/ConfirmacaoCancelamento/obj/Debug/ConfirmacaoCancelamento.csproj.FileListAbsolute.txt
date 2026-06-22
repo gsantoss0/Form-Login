@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\bin\Debug\ConfirmacaoCancelamento.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\bin\Debug\ConfirmacaoCancelamento.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\bin\Debug\ConfirmacaoCancelamento.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\obj\Debug\ConfirmacaoCancelamento.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\obj\Debug\ConfirmacaoCancelamento.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\obj\Debug\ConfirmacaoCancelamento.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\obj\Debug\ConfirmacaoCancelamento.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoCancelamento\ConfirmacaoCancelamento\obj\Debug\ConfirmacaoCancelamento.pdb

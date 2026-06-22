@@ -1,0 +1,11 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.MainForm.resources
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\bin\Debug\CompraCarroNovo.exe.config
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\bin\Debug\CompraCarroNovo.exe
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\bin\Debug\CompraCarroNovo.pdb
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.exe
+C:\Users\TEMP.CENTRO40.034\Downloads\CompraCarroNovo-20260618T112358Z-3-001\CompraCarroNovo\CompraCarroNovo\obj\Debug\CompraCarroNovo.pdb

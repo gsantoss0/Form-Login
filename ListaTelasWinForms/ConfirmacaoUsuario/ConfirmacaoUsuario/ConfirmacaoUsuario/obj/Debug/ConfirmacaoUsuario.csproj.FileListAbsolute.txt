@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\bin\Debug\ConfirmacaoUsuario.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\bin\Debug\ConfirmacaoUsuario.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\bin\Debug\ConfirmacaoUsuario.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\obj\Debug\ConfirmacaoUsuario.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\obj\Debug\ConfirmacaoUsuario.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\obj\Debug\ConfirmacaoUsuario.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\obj\Debug\ConfirmacaoUsuario.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\ConfirmacaoUsuario\ConfirmacaoUsuario\obj\Debug\ConfirmacaoUsuario.pdb

@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\obj\Debug\OrdemDecrescente.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\obj\Debug\OrdemDecrescente.MainForm.resources
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\obj\Debug\OrdemDecrescente.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\bin\Debug\OrdemDecrescente.exe.config
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\bin\Debug\OrdemDecrescente.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\bin\Debug\OrdemDecrescente.pdb
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\obj\Debug\OrdemDecrescente.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\OrdemDecrescente\OrdemDecrescente\obj\Debug\OrdemDecrescente.pdb

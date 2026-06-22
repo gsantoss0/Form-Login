@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\bin\Debug\CategoriaNadador.exe.config
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\bin\Debug\CategoriaNadador.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\bin\Debug\CategoriaNadador.pdb
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\obj\Debug\CategoriaNadador.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\obj\Debug\CategoriaNadador.MainForm.resources
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\obj\Debug\CategoriaNadador.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\obj\Debug\CategoriaNadador.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\CategoriaNadador\CategoriaNadador\obj\Debug\CategoriaNadador.pdb

@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\bin\Debug\QualificacaoVaga.exe.config
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\bin\Debug\QualificacaoVaga.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\bin\Debug\QualificacaoVaga.pdb
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\obj\Debug\QualificacaoVaga.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\obj\Debug\QualificacaoVaga.MainForm.resources
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\obj\Debug\QualificacaoVaga.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\obj\Debug\QualificacaoVaga.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\QualificacaoVaga\QualificacaoVaga\obj\Debug\QualificacaoVaga.pdb

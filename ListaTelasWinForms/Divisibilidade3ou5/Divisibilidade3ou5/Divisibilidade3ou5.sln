@@ -1,0 +1,18 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+# SharpDevelop 5.2
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Divisibilidade3ou5", "Divisibilidade3ou5\Divisibilidade3ou5.csproj", "{2BBA61A7-B9C8-4162-8AA5-CEFF0E3C11FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BBA61A7-B9C8-4162-8AA5-CEFF0E3C11FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BBA61A7-B9C8-4162-8AA5-CEFF0E3C11FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BBA61A7-B9C8-4162-8AA5-CEFF0E3C11FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BBA61A7-B9C8-4162-8AA5-CEFF0E3C11FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

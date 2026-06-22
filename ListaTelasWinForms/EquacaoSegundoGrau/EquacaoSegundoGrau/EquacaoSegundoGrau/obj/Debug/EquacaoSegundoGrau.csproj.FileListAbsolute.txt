@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\obj\Debug\EquacaoSegundoGrau.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\obj\Debug\EquacaoSegundoGrau.MainForm.resources
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\obj\Debug\EquacaoSegundoGrau.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\bin\Debug\EquacaoSegundoGrau.exe.config
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\bin\Debug\EquacaoSegundoGrau.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\bin\Debug\EquacaoSegundoGrau.pdb
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\obj\Debug\EquacaoSegundoGrau.exe
+C:\Users\TEMP.CENTRO40.031\Documents\SharpDevelop Projects\EquacaoSegundoGrau\EquacaoSegundoGrau\obj\Debug\EquacaoSegundoGrau.pdb

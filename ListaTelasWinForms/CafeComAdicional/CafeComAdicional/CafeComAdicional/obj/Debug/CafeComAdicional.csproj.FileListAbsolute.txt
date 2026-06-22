@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\bin\Debug\CafeComAdicional.exe.config
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\bin\Debug\CafeComAdicional.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\bin\Debug\CafeComAdicional.pdb
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\obj\Debug\CafeComAdicional.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\obj\Debug\CafeComAdicional.MainForm.resources
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\obj\Debug\CafeComAdicional.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\obj\Debug\CafeComAdicional.exe
+C:\Users\TEMP.CENTRO40.034\Documents\SharpDevelop Projects\CafeComAdicional\CafeComAdicional\obj\Debug\CafeComAdicional.pdb

@@ -1,0 +1,8 @@
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\bin\Debug\PermissaoDirigir.exe.config
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\bin\Debug\PermissaoDirigir.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\bin\Debug\PermissaoDirigir.pdb
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\obj\Debug\PermissaoDirigir.csprojResolveAssemblyReference.cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\obj\Debug\PermissaoDirigir.MainForm.resources
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\obj\Debug\PermissaoDirigir.csproj.GenerateResource.Cache
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\obj\Debug\PermissaoDirigir.exe
+C:\Users\Guilherme\Documents\SharpDevelop Projects\PermissaoDirigir\PermissaoDirigir\obj\Debug\PermissaoDirigir.pdb
