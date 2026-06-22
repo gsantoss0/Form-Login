@@ -1,8 +1,0 @@
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\bin\Debug\ParOuImpar.exe.config
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\bin\Debug\ParOuImpar.exe
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\bin\Debug\ParOuImpar.pdb
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\obj\Debug\ParOuImpar.csprojResolveAssemblyReference.cache
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\obj\Debug\ParOuImpar.MainForm.resources
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\obj\Debug\ParOuImpar.csproj.GenerateResource.Cache
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\obj\Debug\ParOuImpar.exe
-C:\Users\TEMP.CENTRO40.028\Documents\SharpDevelop Projects\ParOuImpar\ParOuImpar\obj\Debug\ParOuImpar.pdb
