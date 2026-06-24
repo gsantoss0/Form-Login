@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\obj\Debug\EquacaoSegundoGrauPOO.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\obj\Debug\EquacaoSegundoGrauPOO.MainForm.resources
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\obj\Debug\EquacaoSegundoGrauPOO.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\bin\Debug\EquacaoSegundoGrauPOO.exe.config
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\bin\Debug\EquacaoSegundoGrauPOO.exe
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\bin\Debug\EquacaoSegundoGrauPOO.pdb
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\obj\Debug\EquacaoSegundoGrauPOO.exe
+C:\Users\TEMP.CENTRO40.038\Documents\SharpDevelop Projects\EquacaoSegundoGrauPOO\EquacaoSegundoGrauPOO\obj\Debug\EquacaoSegundoGrauPOO.pdb
