@@ -1,0 +1,8 @@
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\obj\Debug\ParImpar.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\obj\Debug\ParImpar.MainForm.resources
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\obj\Debug\ParImpar.csproj.GenerateResource.Cache
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\bin\Debug\ParImpar.exe.config
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\bin\Debug\ParImpar.exe
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\bin\Debug\ParImpar.pdb
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\obj\Debug\ParImpar.exe
+C:\Users\TEMP.CENTRO40.036\Documents\SharpDevelop Projects\ParImpar\ParImpar\obj\Debug\ParImpar.pdb
